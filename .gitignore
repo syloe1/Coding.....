@@ -3,3 +3,5 @@ AGENTS.md
 think.md
 *.exe
 *.pdb
+target/
+Cargo.lock
